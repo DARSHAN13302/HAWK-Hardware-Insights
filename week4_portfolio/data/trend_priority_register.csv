@@ -1,0 +1,6 @@
+﻿Trend,Performance_Efficiency_1to5,Reliability_Safety_1to5,Market_Adoption_Economics_1to5,Innovation_Effectiveness_1to5,Energy_Resource_Sustainability_1to5,Supply_Chain_Resilience_1to5,Balanced_Index_100,Resilience_First_Index_100,Evidence_Caveat
+AI accelerators + HBM,5,3,5,5,3,2,80,72,AI compute and memory demand; concentration and price exposure.
+Chiplets + advanced packaging,5,3,4,5,3,3,78,73,Open standards evolving; package test and yield complexity remain.
+EV power electronics (SiC/GaN),4,4,4,4,4,3,78,76,EV adoption remains strong but regional and cost variation is material.
+AI data-centre power/cooling/optical,4,4,4,4,2,3,72,68,Grid and cooling are scaling constraints; energy impact is significant.
+Edge AI and local inference,4,3,3,4,4,4,72,73,Workload benchmarks improve; affordability and useful adoption still uncertain.

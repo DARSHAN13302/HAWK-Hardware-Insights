@@ -1,0 +1,11 @@
+﻿Dimension,KPI,Calculation_or_Unit,Measurement_Caution
+Performance,Useful workload throughput,Completed valid tasks per second or benchmark score,"Fix workload, input, precision, software and duration."
+Efficiency,Energy per accepted task,Joules / valid completed task,Measure device/board/facility boundary and include idle overhead where relevant.
+Sustained behaviour,Sustained-to-peak ratio,Sustained throughput / initial throughput × 100,State observation window and ambient conditions.
+Repeatability,Coefficient of variation,Standard deviation / mean × 100,"Use repeat runs; report n, median and IQR too."
+Reliability screen,Thermal/throttle/error indicators,"Events, temperatures, error counts and time-to-event",Not a field failure probability; thresholds must be system-specific.
+Market adoption,Shipments / share / design wins,Use source-specific unit and period,"Separate actuals, estimates and forecasts; never mix denominators."
+Economics,Total cost of ownership,BOM + energy + service + warranty + integration,"State time horizon, utilisation and discount assumptions."
+Sustainability,PUE / WUE / embodied and operational energy,Facility and product lifecycle boundary metrics,PUE alone is not workload efficiency; specify water/energy boundaries.
+Supply resilience,Qualified-source concentration / lead time,"Supplier count, concentration, days lead time",A second source is useful only after qualification and capacity reservation.
+Manufacturing,Yield and defect escape,Good units / total units; escaped defects per volume,"Define stage, denominator and sampling plan."
