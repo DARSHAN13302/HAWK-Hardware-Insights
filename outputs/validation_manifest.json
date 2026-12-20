@@ -1,0 +1,33 @@
+{
+  "project": "HAWK Hardware Analytics & Watchdog Kit",
+  "version": "2.0",
+  "generated_on": "2026-12-20",
+  "python_runtime": "3.13.5",
+  "synthetic_device_count": 12,
+  "device_classes": [
+    "Smartphone",
+    "Laptop",
+    "Tablet"
+  ],
+  "repeat_runs_per_device": 5,
+  "synthetic_run_rows": 60,
+  "profiles": [
+    "balanced",
+    "performance",
+    "efficiency",
+    "reliability_first"
+  ],
+  "analysis_command": "python src/hawk_analyzer.py",
+  "test_command": "python -m unittest discover -s tests -v",
+  "test_exit_code": 0,
+  "test_count": 17,
+  "test_pass_count": 17,
+  "test_fail_count": 0,
+  "charts_generated": true,
+  "data_provenance": "SYNTHETIC demonstration data only",
+  "limitations": [
+    "not physical measurements",
+    "risk index is not a failure probability",
+    "scores are cohort-relative"
+  ]
+}

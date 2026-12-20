@@ -1,0 +1,26 @@
+HAWK v2.0 run complete
+Data rows: 60
+Devices: 12
+Device classes: 3
+Profile: balanced
+Normalization scope: within each device class
+Input source types: SYNTHETIC
+Outputs: device_scorecard.csv, profile_rankings.csv
+Warning: scores are cohort-relative screening indicators, not failure probabilities or certifications.
+
+SELECTED PROFILE RANKINGS
+[Laptop]
+1. LP-C | score=76.90 | risk=LOW (18.82) | Pareto details in scorecard
+2. LP-D | score=58.79 | risk=LOW (11.81) | Pareto details in scorecard
+3. LP-A | score=52.90 | risk=LOW (16.38) | Pareto details in scorecard
+4. LP-B | score=30.00 | risk=HIGH (100.00) | Pareto details in scorecard
+[Smartphone]
+1. PH-C | score=76.45 | risk=LOW (23.12) | Pareto details in scorecard
+2. PH-A | score=44.11 | risk=LOW (31.78) | Pareto details in scorecard
+3. PH-D | score=43.85 | risk=LOW (10.24) | Pareto details in scorecard
+4. PH-B | score=39.72 | risk=HIGH (85.00) | Pareto details in scorecard
+[Tablet]
+1. TB-C | score=70.75 | risk=LOW (6.24) | Pareto details in scorecard
+2. TB-A | score=64.73 | risk=MODERATE (37.88) | Pareto details in scorecard
+3. TB-D | score=58.01 | risk=LOW (6.55) | Pareto details in scorecard
+4. TB-B | score=36.77 | risk=HIGH (91.20) | Pareto details in scorecard

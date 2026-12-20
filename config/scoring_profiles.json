@@ -1,0 +1,48 @@
+{
+  "version": "2.0",
+  "normalization": "min-max within device_class; higher-is-better or lower-is-better as specified",
+  "risk_weights": {
+    "temperature": 0.35,
+    "throttling": 0.25,
+    "stress_errors": 0.25,
+    "run_variability": 0.15
+  },
+  "performance_weights": {
+    "cpu": 0.35,
+    "memory": 0.25,
+    "storage": 0.15,
+    "sustained": 0.25
+  },
+  "profiles": {
+    "balanced": {
+      "performance": 0.4,
+      "energy_efficiency": 0.25,
+      "reliability": 0.2,
+      "affordability": 0.15
+    },
+    "performance": {
+      "performance": 0.6,
+      "energy_efficiency": 0.15,
+      "reliability": 0.15,
+      "affordability": 0.1
+    },
+    "efficiency": {
+      "performance": 0.25,
+      "energy_efficiency": 0.45,
+      "reliability": 0.2,
+      "affordability": 0.1
+    },
+    "reliability_first": {
+      "performance": 0.25,
+      "energy_efficiency": 0.15,
+      "reliability": 0.5,
+      "affordability": 0.1
+    }
+  },
+  "risk_bands": {
+    "low_max_exclusive": 35,
+    "moderate_max_exclusive": 65
+  },
+  "minimum_repeats": 3,
+  "disclaimer": "All weights and thresholds are configurable educational screening assumptions, not an industry standard or safety limit."
+}

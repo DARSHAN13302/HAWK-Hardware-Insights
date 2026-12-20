@@ -1,0 +1,22 @@
+test_device_class_mismatch_rejected (test_hawk_analyzer.InputTests.test_device_class_mismatch_rejected) ... ok
+test_empty_data_rejected (test_hawk_analyzer.InputTests.test_empty_data_rejected) ... ok
+test_invalid_numeric_rejected (test_hawk_analyzer.InputTests.test_invalid_numeric_rejected) ... ok
+test_minimum_repeat_count_enforced (test_hawk_analyzer.InputTests.test_minimum_repeat_count_enforced) ... ok
+test_missing_metadata_rejected (test_hawk_analyzer.InputTests.test_missing_metadata_rejected) ... ok
+test_constant_values_neutral (test_hawk_analyzer.NormalizationTests.test_constant_values_neutral) ... ok
+test_higher_better_monotonic (test_hawk_analyzer.NormalizationTests.test_higher_better_monotonic) ... ok
+test_lower_better_monotonic (test_hawk_analyzer.NormalizationTests.test_lower_better_monotonic) ... ok
+test_single_value (test_hawk_analyzer.NormalizationTests.test_single_value) ... ok
+test_12_devices_and_5_repeats (test_hawk_analyzer.ScoringTests.test_12_devices_and_5_repeats) ... ok
+test_all_profiles_generated (test_hawk_analyzer.ScoringTests.test_all_profiles_generated) ... ok
+test_class_aware_scores_are_bounded (test_hawk_analyzer.ScoringTests.test_class_aware_scores_are_bounded) ... ok
+test_other_device_class_does_not_change_phone_scores (test_hawk_analyzer.ScoringTests.test_other_device_class_does_not_change_phone_scores) ... ok
+test_pareto_flag_exists (test_hawk_analyzer.ScoringTests.test_pareto_flag_exists) ... ok
+test_rankings_separate_by_class (test_hawk_analyzer.ScoringTests.test_rankings_separate_by_class) ... ok
+test_median_even_count (test_hawk_analyzer.StatisticsTests.test_median_even_count) ... ok
+test_percentile_interpolation (test_hawk_analyzer.StatisticsTests.test_percentile_interpolation) ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 0.058s
+
+OK

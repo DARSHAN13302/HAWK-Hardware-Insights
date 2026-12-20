@@ -1,0 +1,13 @@
+device_id,device_class,illustrative_price_inr,source_type,note
+PH-A,Smartphone,24999,SYNTHETIC,Illustrative value only; not a product price or market quote.
+PH-B,Smartphone,32999,SYNTHETIC,Illustrative value only; not a product price or market quote.
+PH-C,Smartphone,28999,SYNTHETIC,Illustrative value only; not a product price or market quote.
+PH-D,Smartphone,19999,SYNTHETIC,Illustrative value only; not a product price or market quote.
+LP-A,Laptop,79999,SYNTHETIC,Illustrative value only; not a product price or market quote.
+LP-B,Laptop,114999,SYNTHETIC,Illustrative value only; not a product price or market quote.
+LP-C,Laptop,99999,SYNTHETIC,Illustrative value only; not a product price or market quote.
+LP-D,Laptop,69999,SYNTHETIC,Illustrative value only; not a product price or market quote.
+TB-A,Tablet,42999,SYNTHETIC,Illustrative value only; not a product price or market quote.
+TB-B,Tablet,52999,SYNTHETIC,Illustrative value only; not a product price or market quote.
+TB-C,Tablet,37999,SYNTHETIC,Illustrative value only; not a product price or market quote.
+TB-D,Tablet,32999,SYNTHETIC,Illustrative value only; not a product price or market quote.
