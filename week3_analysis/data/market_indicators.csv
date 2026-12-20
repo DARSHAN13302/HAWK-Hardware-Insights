@@ -1,0 +1,18 @@
+﻿Indicator,Year_or_period,Value,Unit,Data_type,Source_and_note
+Global semiconductor sales,2025,795.64,USD billion,Actual/initial WSTS baseline,WSTS Autumn 2026; source R1
+Global semiconductor sales,2026,1803.2,USD billion,Forecast,WSTS Autumn 2026; +126.6% YoY; source R1
+Global semiconductor sales,2027,2598.6,USD billion,Forecast,WSTS Autumn 2026; +44.1% YoY; source R1
+Memory semiconductor sales,2026,1023,USD billion,"Forecast, approximate",WSTS projects >USD 1 trillion and +345% YoY; source R1
+Logic semiconductor sales,2026,464,USD billion,"Forecast, approximate",WSTS +55% YoY; source R1
+"Global chip sales, October",2026,182.7,USD billion/month,Three-month moving average actual,"SIA; +5.9% MoM, +149.9% YoY; source R2"
+300mm wafer fab equipment spending,2026,176,USD billion,"Forecast, 4Q26 update",SEMI; +41% YoY; source R3
+300mm wafer fab equipment spending,2027,214,USD billion,"Forecast, 4Q26 update",SEMI; +23% YoY; source R3
+Data-centre electricity demand,2025,485,TWh,IEA estimate,Key Questions on Energy and AI; source R8
+Data-centre electricity demand,2030,950,TWh,IEA forecast,Key Questions on Energy and AI; source R8
+PC and tablet shipments,2026,387,million units,IDC forecast,IDC PCD tracker; -13.6% YoY; source R11
+Smartphone shipments,2026,1090,million units,IDC forecast,IDC; -14.0% YoY; source R12
+PC shipments,2026,255,million units,IDC forecast,IDC; -13.9% YoY; source R12
+Electric-car sales share,2025,25,percent of new-car sales,IEA reported,>20 million cars; source R14
+Electric-car sales share,2026,29,percent of new-car sales,IEA estimate,Based on H1 2026 evidence; source R15
+India electronics production,2025.5,13.11,INR lakh crore,FY2025-26 government-reported,MeitY/PIB; +15.8% YoY; source R17
+India electronics exports,2025.5,4.24,INR lakh crore,FY2025-26 government-reported,MeitY/PIB; source R17
